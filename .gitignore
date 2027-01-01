@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+.DS_Store
+*.log
+.env
+.env.*
+tsconfig.tsbuildinfo
+
+.vercel
+
+# Generated previews and local credentials
+/public/images/
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+.npmrc
+.netrc

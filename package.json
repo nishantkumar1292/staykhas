@@ -1,0 +1,37 @@
+{
+  "name": "staykhas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/illustrate.mjs",
+    "dev": "next dev --port 3000",
+    "prebuild": "node scripts/illustrate.mjs",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node scripts/illustrate.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.7.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sharp": "0.35.6",
+    "tailwind-merge": "^3.3.0",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.184.1",
+    "jiti": "^2.7.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3"
+  }
+}
